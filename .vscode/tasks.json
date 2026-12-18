@@ -11,7 +11,7 @@
             },
             "args": [
                 "build",
-                "${workspaceFolder}/IonideTestExplorerRegression.sln",
+                "${workspaceFolder}/IonideTestExplorerRegression.slnx",
                 "/property:GenerateFullPaths=true",
                 "/consoleloggerparameters:NoSummary"
             ],
